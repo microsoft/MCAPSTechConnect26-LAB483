@@ -44,8 +44,8 @@ For this lab path, you'll need a Microsoft Foundry project with a deployed langu
     - **Username**: +++@lab.CloudPortalCredential(User1).Username+++
     - **Temporary Access Pass**: +++@lab.CloudPortalCredential(User1).TAP+++
 
-    >[!Alert] On the **Create Project** popup, if you see errors, close it and then confirm that New Foundry is **Not Selected**.
-    <img width="114" height="44" alt="image" src="https://github.com/user-attachments/assets/6a50eaed-348f-4756-bd41-a8fb6cc67795" />
+    >[!Alert] On the **Create Project** popup, if you see errors, close the popup, select your user icon in the upper right, then select **Switch to previous Foundry**.
+    <img width="263" height="399" alt="image" src="https://github.com/user-attachments/assets/7ce32739-4bae-410f-918d-f941e9bc40b2" />
 
 1. [] In the middle of the page you'll find a section called **Explore models and capabilities**. Inside it, click on the **Go to full model catalog** link.
 ![Open the full model catalog](images/00-prerequisites/full-model-catalog.png)
