@@ -351,7 +351,7 @@ Now let's interact with your agent!
 
 1. [] In Microsoft 365 Copilot, try asking: +++What can you do?+++
 
-    > [!Hint] If you get an error, just try again. The first time you deploy the agent, you might get a timeout since it's running locally on your machine. If you still get an error or strange messages like {{Message.StartConversationPlugin}}, just move on and try the next prompts.
+    > [!Hint] If you get an error, just try again. The first time you deploy the agent, you might get a timeout since it's running locally on your machine. If you still get an error or strange messages like {{Message.StartConversationPlugin}}, just move on and try the next prompts. You can also try starting a new chat by selecting the Insurance Agent local under Agents to start a new chat. 
 
 1. [] Try asking: +++What's today's date?+++
 
